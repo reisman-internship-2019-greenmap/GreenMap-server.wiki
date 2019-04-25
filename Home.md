@@ -14,3 +14,11 @@ https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs
 
 https://www.w3schools.com/nodejs/
 
+Google Cloud for Deploying:
+
+https://cloud.google.com/nodejs/docs/setup
+
+https://codelabs.developers.google.com/codelabs/cloud-app-engine-node/index.html?index=..%2F..index#0
+
+
+
