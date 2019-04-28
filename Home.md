@@ -4,6 +4,11 @@ Intro to JavaScript:
 
 https://developer.mozilla.org/en-US/docs/Web/JavaScript
 
+(nice syntax intro) http://speakingjs.com/es5/ch01.html
+
+working with Json:
+http://speakingjs.com/es5/ch22.html
+
 Concepts for a server:
 
 https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps
